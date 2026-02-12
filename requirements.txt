@@ -1,0 +1,7 @@
+streamlit
+pandas
+numpy
+SQLAlchemy
+statsmodels
+pmdarima
+scikit-learn
